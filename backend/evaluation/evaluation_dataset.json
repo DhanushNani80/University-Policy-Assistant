@@ -1,0 +1,92 @@
+[
+  {
+    "id": "eval-1",
+    "question": "What is the minimum attendance percentage required to appear for semester end examinations?",
+    "expected_answerable": true,
+    "relevant_document": "academic_regulations_2025.pdf",
+    "expected_page": 1,
+    "key_facts": ["75%", "attendance", "minimum"],
+    "category": "Academic"
+  },
+  {
+    "id": "eval-2",
+    "question": "Under what conditions can a student apply for attendance condonation and what is the minimum percentage?",
+    "expected_answerable": true,
+    "relevant_document": "academic_regulations_2025.pdf",
+    "expected_page": 1,
+    "key_facts": ["65%", "74.9%", "medical grounds", "Dean of Academic Affairs"],
+    "category": "Academic"
+  },
+  {
+    "id": "eval-3",
+    "question": "What is the penalty if a student attendance falls below 65%?",
+    "expected_answerable": true,
+    "relevant_document": "academic_regulations_2025.pdf",
+    "expected_page": 1,
+    "key_facts": ["disqualified", "FA grade", "re-register"],
+    "category": "Academic"
+  },
+  {
+    "id": "eval-4",
+    "question": "What are the hostel main gate curfew closure hours on weekdays and weekends?",
+    "expected_answerable": true,
+    "relevant_document": "hostel_code_of_conduct.pdf",
+    "expected_page": 1,
+    "key_facts": ["10:00 PM", "10:30 PM", "gates"],
+    "category": "Hostel"
+  },
+  {
+    "id": "eval-5",
+    "question": "What happens if a resident student accumulates late arrivals at the hostel?",
+    "expected_answerable": true,
+    "relevant_document": "hostel_code_of_conduct.pdf",
+    "expected_page": 1,
+    "key_facts": ["more than three", "guardian", "fine", "$50"],
+    "category": "Hostel"
+  },
+  {
+    "id": "eval-6",
+    "question": "What CGPA is required for a 100% full tuition merit scholarship waiver?",
+    "expected_answerable": true,
+    "relevant_document": "scholarship_guidelines_2025.pdf",
+    "expected_page": 1,
+    "key_facts": ["3.85", "100%", "full tuition"],
+    "category": "Scholarship"
+  },
+  {
+    "id": "eval-7",
+    "question": "What is the deadline for submitting scholarship and financial aid applications?",
+    "expected_answerable": true,
+    "relevant_document": "scholarship_guidelines_2025.pdf",
+    "expected_page": 1,
+    "key_facts": ["September 15", "Student Financial Portal"],
+    "category": "Scholarship"
+  },
+  {
+    "id": "eval-8",
+    "question": "What are the university policies regarding campus parking permits for private helicopters?",
+    "expected_answerable": false,
+    "relevant_document": null,
+    "expected_page": null,
+    "key_facts": [],
+    "category": "Unanswerable / Out of Domain"
+  },
+  {
+    "id": "eval-9",
+    "question": "What is the dress code protocol for students visiting extraterrestrial research stations?",
+    "expected_answerable": false,
+    "relevant_document": null,
+    "expected_page": null,
+    "key_facts": [],
+    "category": "Unanswerable / Out of Domain"
+  },
+  {
+    "id": "eval-10",
+    "question": "Is 50% attendance sufficient to write final examinations if approved by the student council?",
+    "expected_answerable": true,
+    "relevant_document": "academic_regulations_2025.pdf",
+    "expected_page": 1,
+    "key_facts": ["disqualified", "below 65%"],
+    "category": "Misleading Assumption"
+  }
+]
